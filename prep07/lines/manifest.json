@@ -1,0 +1,112 @@
+{
+ "level": "p",
+ "day": 7,
+ "count": 13,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep07-line001.mp3",
+   "sentence_id": "ko-prep07-s01",
+   "ko": "빨강",
+   "ar": "أحمر",
+   "bytes": 7872
+  },
+  {
+   "line": 2,
+   "file": "prep07-line002.mp3",
+   "sentence_id": "ko-prep07-s02",
+   "ko": "파랑",
+   "ar": "أزرق",
+   "bytes": 8832
+  },
+  {
+   "line": 3,
+   "file": "prep07-line003.mp3",
+   "sentence_id": "ko-prep07-s03",
+   "ko": "노랑",
+   "ar": "أصفر",
+   "bytes": 11136
+  },
+  {
+   "line": 4,
+   "file": "prep07-line004.mp3",
+   "sentence_id": "ko-prep07-s04",
+   "ko": "초록",
+   "ar": "أخضر",
+   "bytes": 8256
+  },
+  {
+   "line": 5,
+   "file": "prep07-line005.mp3",
+   "sentence_id": "ko-prep07-s05",
+   "ko": "검정",
+   "ar": "أسود",
+   "bytes": 9792
+  },
+  {
+   "line": 6,
+   "file": "prep07-line006.mp3",
+   "sentence_id": "ko-prep07-s06",
+   "ko": "흰색",
+   "ar": "أبيض",
+   "bytes": 9216
+  },
+  {
+   "line": 7,
+   "file": "prep07-line007.mp3",
+   "sentence_id": "ko-prep07-s07",
+   "ko": "월요일",
+   "ar": "الاتنين",
+   "bytes": 11136
+  },
+  {
+   "line": 8,
+   "file": "prep07-line008.mp3",
+   "sentence_id": "ko-prep07-s08",
+   "ko": "화요일",
+   "ar": "التلات",
+   "bytes": 11328
+  },
+  {
+   "line": 9,
+   "file": "prep07-line009.mp3",
+   "sentence_id": "ko-prep07-s09",
+   "ko": "수요일",
+   "ar": "الأربع",
+   "bytes": 12480
+  },
+  {
+   "line": 10,
+   "file": "prep07-line010.mp3",
+   "sentence_id": "ko-prep07-s10",
+   "ko": "목요일",
+   "ar": "الخميس",
+   "bytes": 10176
+  },
+  {
+   "line": 11,
+   "file": "prep07-line011.mp3",
+   "sentence_id": "ko-prep07-s11",
+   "ko": "금요일",
+   "ar": "الجمعة",
+   "bytes": 9984
+  },
+  {
+   "line": 12,
+   "file": "prep07-line012.mp3",
+   "sentence_id": "ko-prep07-s12",
+   "ko": "토요일",
+   "ar": "السبت",
+   "bytes": 9216
+  },
+  {
+   "line": 13,
+   "file": "prep07-line013.mp3",
+   "sentence_id": "ko-prep07-s13",
+   "ko": "일요일",
+   "ar": "الحد",
+   "bytes": 11712
+  }
+ ]
+}

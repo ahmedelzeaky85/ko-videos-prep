@@ -1,0 +1,96 @@
+{
+ "level": "p",
+ "day": 5,
+ "count": 11,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep05-line001.mp3",
+   "sentence_id": "ko-prep05-s01",
+   "ko": "십일",
+   "ar": "حداشر. عشرة + واحد",
+   "bytes": 9984
+  },
+  {
+   "line": 2,
+   "file": "prep05-line002.mp3",
+   "sentence_id": "ko-prep05-s02",
+   "ko": "십이",
+   "ar": "اتناشر",
+   "bytes": 8256
+  },
+  {
+   "line": 3,
+   "file": "prep05-line003.mp3",
+   "sentence_id": "ko-prep05-s03",
+   "ko": "이십",
+   "ar": "عشرين. اتنين + عشرة",
+   "bytes": 10944
+  },
+  {
+   "line": 4,
+   "file": "prep05-line004.mp3",
+   "sentence_id": "ko-prep05-s04",
+   "ko": "삼십",
+   "ar": "تلاتين",
+   "bytes": 12096
+  },
+  {
+   "line": 5,
+   "file": "prep05-line005.mp3",
+   "sentence_id": "ko-prep05-s05",
+   "ko": "사십",
+   "ar": "أربعين",
+   "bytes": 9792
+  },
+  {
+   "line": 6,
+   "file": "prep05-line006.mp3",
+   "sentence_id": "ko-prep05-s06",
+   "ko": "오십",
+   "ar": "خمسين",
+   "bytes": 9600
+  },
+  {
+   "line": 7,
+   "file": "prep05-line007.mp3",
+   "sentence_id": "ko-prep05-s07",
+   "ko": "육십",
+   "ar": "ستين",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "prep05-line008.mp3",
+   "sentence_id": "ko-prep05-s08",
+   "ko": "칠십",
+   "ar": "سبعين",
+   "bytes": 9024
+  },
+  {
+   "line": 9,
+   "file": "prep05-line009.mp3",
+   "sentence_id": "ko-prep05-s09",
+   "ko": "팔십",
+   "ar": "تمانين",
+   "bytes": 8832
+  },
+  {
+   "line": 10,
+   "file": "prep05-line010.mp3",
+   "sentence_id": "ko-prep05-s10",
+   "ko": "구십",
+   "ar": "تسعين",
+   "bytes": 12096
+  },
+  {
+   "line": 11,
+   "file": "prep05-line011.mp3",
+   "sentence_id": "ko-prep05-s11",
+   "ko": "백",
+   "ar": "مية",
+   "bytes": 10176
+  }
+ ]
+}
