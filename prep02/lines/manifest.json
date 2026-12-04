@@ -1,0 +1,48 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 5,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep02-line001.mp3",
+   "sentence_id": "ko-prep02-s01",
+   "ko": "ㄲ : 꿀",
+   "ar": "كاف مشددة من غير نفس. الكلمة معناها عسل",
+   "bytes": 8832
+  },
+  {
+   "line": 2,
+   "file": "prep02-line002.mp3",
+   "sentence_id": "ko-prep02-s02",
+   "ko": "ㄸ : 딸",
+   "ar": "دال مشددة. الكلمة معناها بنت",
+   "bytes": 9216
+  },
+  {
+   "line": 3,
+   "file": "prep02-line003.mp3",
+   "sentence_id": "ko-prep02-s03",
+   "ko": "ㅃ : 빵",
+   "ar": "باء مشددة. الكلمة معناها عيش",
+   "bytes": 9024
+  },
+  {
+   "line": 4,
+   "file": "prep02-line004.mp3",
+   "sentence_id": "ko-prep02-s04",
+   "ko": "ㅆ : 쌀",
+   "ar": "سين مشددة. الكلمة معناها رز",
+   "bytes": 8064
+  },
+  {
+   "line": 5,
+   "file": "prep02-line005.mp3",
+   "sentence_id": "ko-prep02-s05",
+   "ko": "ㅉ : 짜다",
+   "ar": "جيم مشددة. الكلمة معناها مالح",
+   "bytes": 9600
+  }
+ ]
+}

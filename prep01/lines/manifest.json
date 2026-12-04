@@ -1,0 +1,64 @@
+{
+ "level": "p",
+ "day": 1,
+ "count": 7,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep01-line001.mp3",
+   "sentence_id": "ko-prep01-s01",
+   "ko": "ㄱ : 국",
+   "ar": "آخر المقطع بينطق كاف خفيفة. الكلمة معناها شوربة",
+   "bytes": 8256
+  },
+  {
+   "line": 2,
+   "file": "prep01-line002.mp3",
+   "sentence_id": "ko-prep01-s02",
+   "ko": "ㄴ : 눈",
+   "ar": "آخر المقطع بينطق نون. الكلمة معناها عين أو تلج",
+   "bytes": 8256
+  },
+  {
+   "line": 3,
+   "file": "prep01-line003.mp3",
+   "sentence_id": "ko-prep01-s03",
+   "ko": "ㄷ : 옷",
+   "ar": "آخر المقطع بينطق دال خفيفة. الكلمة معناها هدوم",
+   "bytes": 9024
+  },
+  {
+   "line": 4,
+   "file": "prep01-line004.mp3",
+   "sentence_id": "ko-prep01-s04",
+   "ko": "ㄹ : 물",
+   "ar": "آخر المقطع بينطق لام خفيفة. الكلمة معناها مية",
+   "bytes": 10176
+  },
+  {
+   "line": 5,
+   "file": "prep01-line005.mp3",
+   "sentence_id": "ko-prep01-s05",
+   "ko": "ㅁ : 밥",
+   "ar": "آخر المقطع بينطق ميم. الكلمة معناها أكل أو رز",
+   "bytes": 9600
+  },
+  {
+   "line": 6,
+   "file": "prep01-line006.mp3",
+   "sentence_id": "ko-prep01-s06",
+   "ko": "ㅂ : 집",
+   "ar": "آخر المقطع بينطق باء خفيفة. الكلمة معناها بيت",
+   "bytes": 10944
+  },
+  {
+   "line": 7,
+   "file": "prep01-line007.mp3",
+   "sentence_id": "ko-prep01-s07",
+   "ko": "ㅇ : 강",
+   "ar": "آخر المقطع بينطق نون غنّاية من الأنف. الكلمة معناها نهر",
+   "bytes": 8832
+  }
+ ]
+}
