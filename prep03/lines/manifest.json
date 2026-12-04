@@ -1,0 +1,56 @@
+{
+ "level": "p",
+ "day": 3,
+ "count": 6,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep03-line001.mp3",
+   "sentence_id": "ko-prep03-s01",
+   "ko": "한국어",
+   "ar": "هانغوغو. الحرف الأخير اتنقل للحركة اللي بعده",
+   "bytes": 10368
+  },
+  {
+   "line": 2,
+   "file": "prep03-line002.mp3",
+   "sentence_id": "ko-prep03-s02",
+   "ko": "음악",
+   "ar": "أوماك. الكاف راحت على الحركة",
+   "bytes": 23424
+  },
+  {
+   "line": 3,
+   "file": "prep03-line003.mp3",
+   "sentence_id": "ko-prep03-s03",
+   "ko": "밥을",
+   "ar": "بابول. الباء اتنقلت للحركة",
+   "bytes": 7872
+  },
+  {
+   "line": 4,
+   "file": "prep03-line004.mp3",
+   "sentence_id": "ko-prep03-s04",
+   "ko": "집에",
+   "ar": "جيبي. الباء اتنقلت للحركة",
+   "bytes": 12480
+  },
+  {
+   "line": 5,
+   "file": "prep03-line005.mp3",
+   "sentence_id": "ko-prep03-s05",
+   "ko": "옷이",
+   "ar": "أوشي. السين اتنقلت واتنطقت ش",
+   "bytes": 8448
+  },
+  {
+   "line": 6,
+   "file": "prep03-line006.mp3",
+   "sentence_id": "ko-prep03-s06",
+   "ko": "꽃이",
+   "ar": "كوتشي. التش اتنقلت واتنطقت تش",
+   "bytes": 9408
+  }
+ ]
+}

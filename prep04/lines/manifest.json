@@ -1,0 +1,96 @@
+{
+ "level": "p",
+ "day": 4,
+ "count": 11,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep04-line001.mp3",
+   "sentence_id": "ko-prep04-s01",
+   "ko": "영",
+   "ar": "صفر. وبتتنطق كمان 공 في أرقام التليفون",
+   "bytes": 8640
+  },
+  {
+   "line": 2,
+   "file": "prep04-line002.mp3",
+   "sentence_id": "ko-prep04-s02",
+   "ko": "일",
+   "ar": "واحد",
+   "bytes": 8064
+  },
+  {
+   "line": 3,
+   "file": "prep04-line003.mp3",
+   "sentence_id": "ko-prep04-s03",
+   "ko": "이",
+   "ar": "اتنين",
+   "bytes": 8256
+  },
+  {
+   "line": 4,
+   "file": "prep04-line004.mp3",
+   "sentence_id": "ko-prep04-s04",
+   "ko": "삼",
+   "ar": "تلاتة",
+   "bytes": 10176
+  },
+  {
+   "line": 5,
+   "file": "prep04-line005.mp3",
+   "sentence_id": "ko-prep04-s05",
+   "ko": "사",
+   "ar": "أربعة",
+   "bytes": 10176
+  },
+  {
+   "line": 6,
+   "file": "prep04-line006.mp3",
+   "sentence_id": "ko-prep04-s06",
+   "ko": "오",
+   "ar": "خمسة",
+   "bytes": 12096
+  },
+  {
+   "line": 7,
+   "file": "prep04-line007.mp3",
+   "sentence_id": "ko-prep04-s07",
+   "ko": "육",
+   "ar": "ستة",
+   "bytes": 9024
+  },
+  {
+   "line": 8,
+   "file": "prep04-line008.mp3",
+   "sentence_id": "ko-prep04-s08",
+   "ko": "칠",
+   "ar": "سبعة",
+   "bytes": 7680
+  },
+  {
+   "line": 9,
+   "file": "prep04-line009.mp3",
+   "sentence_id": "ko-prep04-s09",
+   "ko": "팔",
+   "ar": "تمانية",
+   "bytes": 7872
+  },
+  {
+   "line": 10,
+   "file": "prep04-line010.mp3",
+   "sentence_id": "ko-prep04-s10",
+   "ko": "구",
+   "ar": "تسعة",
+   "bytes": 8640
+  },
+  {
+   "line": 11,
+   "file": "prep04-line011.mp3",
+   "sentence_id": "ko-prep04-s11",
+   "ko": "십",
+   "ar": "عشرة",
+   "bytes": 13824
+  }
+ ]
+}
