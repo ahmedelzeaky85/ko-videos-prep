@@ -1,0 +1,120 @@
+{
+ "level": "p",
+ "day": 1,
+ "count": 14,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "alpha1-line001.mp3",
+   "sentence_id": "ko-alpha1-s01",
+   "ko": "ㄱ 기역 · 가",
+   "ar": "ج/ك خفيفة",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "alpha1-line002.mp3",
+   "sentence_id": "ko-alpha1-s02",
+   "ko": "ㄴ 니은 · 나",
+   "ar": "ن",
+   "bytes": 17280
+  },
+  {
+   "line": 3,
+   "file": "alpha1-line003.mp3",
+   "sentence_id": "ko-alpha1-s03",
+   "ko": "ㄷ 디귿 · 다",
+   "ar": "د",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "alpha1-line004.mp3",
+   "sentence_id": "ko-alpha1-s04",
+   "ko": "ㄹ 리을 · 라",
+   "ar": "ر/ل",
+   "bytes": 17280
+  },
+  {
+   "line": 5,
+   "file": "alpha1-line005.mp3",
+   "sentence_id": "ko-alpha1-s05",
+   "ko": "ㅁ 미음 · 마",
+   "ar": "م",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "alpha1-line006.mp3",
+   "sentence_id": "ko-alpha1-s06",
+   "ko": "ㅂ 비읍 · 바",
+   "ar": "ب",
+   "bytes": 16128
+  },
+  {
+   "line": 7,
+   "file": "alpha1-line007.mp3",
+   "sentence_id": "ko-alpha1-s07",
+   "ko": "ㅅ 시옷 · 사",
+   "ar": "س",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "alpha1-line008.mp3",
+   "sentence_id": "ko-alpha1-s08",
+   "ko": "ㅇ 이응 · 아",
+   "ar": "بدون صوت في الأول",
+   "bytes": 19968
+  },
+  {
+   "line": 9,
+   "file": "alpha1-line009.mp3",
+   "sentence_id": "ko-alpha1-s09",
+   "ko": "ㅈ 지읒 · 자",
+   "ar": "ج",
+   "bytes": 15360
+  },
+  {
+   "line": 10,
+   "file": "alpha1-line010.mp3",
+   "sentence_id": "ko-alpha1-s10",
+   "ko": "ㅊ 치읓 · 차",
+   "ar": "تش مع نفس",
+   "bytes": 19200
+  },
+  {
+   "line": 11,
+   "file": "alpha1-line011.mp3",
+   "sentence_id": "ko-alpha1-s11",
+   "ko": "ㅋ 키읔 · 카",
+   "ar": "ك مع نفس",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "alpha1-line012.mp3",
+   "sentence_id": "ko-alpha1-s12",
+   "ko": "ㅌ 티읕 · 타",
+   "ar": "ت مع نفس",
+   "bytes": 15744
+  },
+  {
+   "line": 13,
+   "file": "alpha1-line013.mp3",
+   "sentence_id": "ko-alpha1-s13",
+   "ko": "ㅍ 피읖 · 파",
+   "ar": "ب مع نفس",
+   "bytes": 17472
+  },
+  {
+   "line": 14,
+   "file": "alpha1-line014.mp3",
+   "sentence_id": "ko-alpha1-s14",
+   "ko": "ㅎ 히읗 · 하",
+   "ar": "ه",
+   "bytes": 17664
+  }
+ ]
+}

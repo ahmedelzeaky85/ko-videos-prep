@@ -1,0 +1,176 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 21,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "alpha2-line001.mp3",
+   "sentence_id": "ko-alpha2-s01",
+   "ko": "ㅏ 아 · 아이",
+   "ar": "طفل",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "alpha2-line002.mp3",
+   "sentence_id": "ko-alpha2-s02",
+   "ko": "ㅑ 야 · 야구",
+   "ar": "بيسبول",
+   "bytes": 18048
+  },
+  {
+   "line": 3,
+   "file": "alpha2-line003.mp3",
+   "sentence_id": "ko-alpha2-s03",
+   "ko": "ㅓ 어 · 어머니",
+   "ar": "أم",
+   "bytes": 17856
+  },
+  {
+   "line": 4,
+   "file": "alpha2-line004.mp3",
+   "sentence_id": "ko-alpha2-s04",
+   "ko": "ㅕ 여 · 여자",
+   "ar": "ست",
+   "bytes": 18240
+  },
+  {
+   "line": 5,
+   "file": "alpha2-line005.mp3",
+   "sentence_id": "ko-alpha2-s05",
+   "ko": "ㅗ 오 · 오이",
+   "ar": "خيار",
+   "bytes": 18816
+  },
+  {
+   "line": 6,
+   "file": "alpha2-line006.mp3",
+   "sentence_id": "ko-alpha2-s06",
+   "ko": "ㅛ 요 · 요리",
+   "ar": "طبخ",
+   "bytes": 19008
+  },
+  {
+   "line": 7,
+   "file": "alpha2-line007.mp3",
+   "sentence_id": "ko-alpha2-s07",
+   "ko": "ㅜ 우 · 우유",
+   "ar": "لبن",
+   "bytes": 18240
+  },
+  {
+   "line": 8,
+   "file": "alpha2-line008.mp3",
+   "sentence_id": "ko-alpha2-s08",
+   "ko": "ㅠ 유 · 유리",
+   "ar": "إزاز",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "alpha2-line009.mp3",
+   "sentence_id": "ko-alpha2-s09",
+   "ko": "ㅡ 으 · 음악",
+   "ar": "موسيقى",
+   "bytes": 47616
+  },
+  {
+   "line": 10,
+   "file": "alpha2-line010.mp3",
+   "sentence_id": "ko-alpha2-s10",
+   "ko": "ㅣ 이 · 이",
+   "ar": "سنة",
+   "bytes": 17856
+  },
+  {
+   "line": 11,
+   "file": "alpha2-line011.mp3",
+   "sentence_id": "ko-alpha2-s11",
+   "ko": "ㅐ 애 · 개",
+   "ar": "كلب",
+   "bytes": 48768
+  },
+  {
+   "line": 12,
+   "file": "alpha2-line012.mp3",
+   "sentence_id": "ko-alpha2-s12",
+   "ko": "ㅔ 에 · 네",
+   "ar": "أيوه",
+   "bytes": 50112
+  },
+  {
+   "line": 13,
+   "file": "alpha2-line013.mp3",
+   "sentence_id": "ko-alpha2-s13",
+   "ko": "ㅚ 외 · 회사",
+   "ar": "شركة",
+   "bytes": 48000
+  },
+  {
+   "line": 14,
+   "file": "alpha2-line014.mp3",
+   "sentence_id": "ko-alpha2-s14",
+   "ko": "ㅟ 위 · 귀",
+   "ar": "ودن",
+   "bytes": 42048
+  },
+  {
+   "line": 15,
+   "file": "alpha2-line015.mp3",
+   "sentence_id": "ko-alpha2-s15",
+   "ko": "ㅢ 의 · 의사",
+   "ar": "دكتور",
+   "bytes": 66240
+  },
+  {
+   "line": 16,
+   "file": "alpha2-line016.mp3",
+   "sentence_id": "ko-alpha2-s16",
+   "ko": "ㅘ 와 · 과자",
+   "ar": "بسكوت",
+   "bytes": 51840
+  },
+  {
+   "line": 17,
+   "file": "alpha2-line017.mp3",
+   "sentence_id": "ko-alpha2-s17",
+   "ko": "ㅝ 워 · 원",
+   "ar": "وون العملة",
+   "bytes": 53952
+  },
+  {
+   "line": 18,
+   "file": "alpha2-line018.mp3",
+   "sentence_id": "ko-alpha2-s18",
+   "ko": "ㅙ 왜 · 왜",
+   "ar": "ليه",
+   "bytes": 45120
+  },
+  {
+   "line": 19,
+   "file": "alpha2-line019.mp3",
+   "sentence_id": "ko-alpha2-s19",
+   "ko": "ㅞ 웨 · 웨이터",
+   "ar": "ويتر",
+   "bytes": 49920
+  },
+  {
+   "line": 20,
+   "file": "alpha2-line020.mp3",
+   "sentence_id": "ko-alpha2-s20",
+   "ko": "ㅒ 얘 · 얘기",
+   "ar": "كلام",
+   "bytes": 51648
+  },
+  {
+   "line": 21,
+   "file": "alpha2-line021.mp3",
+   "sentence_id": "ko-alpha2-s21",
+   "ko": "ㅖ 예 · 예",
+   "ar": "أيوه",
+   "bytes": 50112
+  }
+ ]
+}
